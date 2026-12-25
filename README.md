@@ -71,18 +71,23 @@ pip install pandas numpy scipy statsmodels matplotlib seaborn geopandas xarray c
 If you use this repository or its findings in your research, please cite the following published manuscript.
 
 **APA Style**
+
 Hossain, A., Akter, S., & Akter, F. (2026). Heatwaves spell to consequent heavy rainfall in a changing climate over Bangladesh. *PLoS One, 21*(11), e0362951.
 
 **MLA Style**
+
 Hossain, Amir, Sumia Akter, and Fatima Akter. "Heatwaves spell to consequent heavy rainfall in a changing climate over Bangladesh." *PLoS One* 21.11 (2026): e0362951.
 
 **Chicago Style**
+
 Hossain, Amir, Sumia Akter, and Fatima Akter. "Heatwaves spell to consequent heavy rainfall in a changing climate over Bangladesh." *PLoS One* 21, no. 11 (2026): e0362951.
 
 **Harvard Style**
+
 Hossain, A., Akter, S. and Akter, F., 2026. Heatwaves spell to consequent heavy rainfall in a changing climate over Bangladesh. *PLoS One*, 21(11), p.e0362951.
 
 **Vancouver Style**
+
 Hossain A, Akter S, Akter F. Heatwaves spell to consequent heavy rainfall in a changing climate over Bangladesh. PLoS One. 2026 Nov 19;21(11):e0362951.
 
 

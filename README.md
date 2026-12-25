@@ -90,7 +90,7 @@ Hossain A, Akter S, Akter F. Heatwaves spell to consequent heavy rainfall in a c
 
 ## Contact
 
-For questions, suggestions, or collaboration, please contact the corresponding author via email:
+For questions, suggestions, or collaboration, please contact the authors via email:
 
 **Email:** <a href="mailto:amir-1-2020417022@met.du.ac.bd">amir-1-2020417022@met.du.ac.bd</a><br>
 <a href="mailto:amirhossain.met@gmail.com">amirhossain.met@gmail.com</a><br>

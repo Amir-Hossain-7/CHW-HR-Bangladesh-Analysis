@@ -77,9 +77,9 @@ If you use this repository, please cite the associated manuscript.
 
 For questions, suggestions, or collaboration, please contact the corresponding author via email:
 
-**Email:** amir-1-2020417022@met.du.ac.bd\n
-           amirhossain.met@gmail.com\n
-           sumiaakter.met@gmail.com\n
-           sumia-1-2020617020@met.du.ac.bd\n
-           fatima.geoenv@du.ac.bd
+**Email:** <a href="mailto:amir-1-2020417022@met.du.ac.bd">amir-1-2020417022@met.du.ac.bd</a><br>
+<a href="mailto:amirhossain.met@gmail.com">amirhossain.met@gmail.com</a><br>
+<a href="mailto:sumiaakter.met@gmail.com">sumiaakter.met@gmail.com</a><br>
+<a href="mailto:sumia-1-2020617020@met.du.ac.bd">sumia-1-2020617020@met.du.ac.bd</a><br>
+<a href="mailto:fatima.geoenv@du.ac.bd">fatima.geoenv@du.ac.bd</a>
            

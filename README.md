@@ -1,10 +1,10 @@
 # CHW-HR Bangladesh Analysis
 
-This repository contains the analysis code for the manuscript investigating **compound heatwave–heavy rainfall (CHW-HR) events** in Bangladesh during the pre-monsoon season (**March–May, 1991–2024**), submitted to **PLOS ONE**.
+This repository contains the analysis code for the manuscript investigating **consecutive heatwave–heavy rainfall (CHW-HR) events** in Bangladesh during the pre-monsoon season (**March–May, 1991–2024**), submitted to **PLOS ONE**.
 
 ## Overview
 
-This study uses **Bangladesh Meteorological Department (BMD)** station observations from **32 meteorological stations** together with **ERA5** reanalysis data to investigate the spatial and temporal characteristics of **compound heatwave–heavy rainfall (CHW-HR) events** and their associated atmospheric mechanisms.
+This study uses **Bangladesh Meteorological Department (BMD)** station observations from **32 meteorological stations** together with **ERA5** reanalysis data to investigate the spatial and temporal characteristics of **consecutive heatwave–heavy rainfall (CHW-HR) events** and their associated atmospheric mechanisms.
 
 ### Event definitions
 
@@ -77,4 +77,9 @@ If you use this repository, please cite the associated manuscript.
 
 For questions, suggestions, or collaboration, please contact the corresponding author via email:
 
-**Email:** amirhossain.met@gmail.com
+**Email:** amir-1-2020417022@met.du.ac.bd
+           amirhossain.met@gmail.com 
+           sumiaakter.met@gmail.com
+           sumia-1-2020617020@met.du.ac.bd
+           fatima.geoenv@du.ac.bd
+           
